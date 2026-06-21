@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Financeiro LT</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <div id="app">
+
+    <!-- LOGIN -->
+    <div id="loginScreen" class="screen active">
+      <h1>💰 Financeiro LT</h1>
+      <p>Digite sua senha</p>
+      <input type="password" id="password" placeholder="Senha">
+      <button onclick="login()">Entrar</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="screen">
+
+      <h2>Dashboard</h2>
+
+      <div class="card">
+        <h3>Saldo</h3>
+        <h1 id="saldo">€0</h1>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Ganhos</h3>
+          <p id="ganhos">€0</p>
+        </div>
+
+        <div class="card">
+          <h3>Despesas</h3>
+          <p id="despesas">€0</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button onclick="addGanho()">+ Ganho</button>
+        <button onclick="addDespesa()">+ Despesa</button>
+      </div>
+
+      <h3>Últimos lançamentos</h3>
+      <ul id="lista"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
